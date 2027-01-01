@@ -18,7 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Instalado a partir da Sprint 8 (embeddings). Fica fora do ambiente padrão para a imagem continuar leve.
-ia = ["fastembed>=0.9,<0.10"]
+ia = ["fastembed>=0.9,<0.11"]
 
 [project.scripts]
 radar = "radar.cli:app"
